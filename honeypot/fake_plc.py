@@ -16,7 +16,7 @@ def sync_reg():
             holdingReg.setValues(adr+1,[val])
         time.sleep(1)
 
-def startrealPLC():
+def startfakePLC():
     print("Starting fake simulator...")
     startSimulator()
     print("Starting Reg synchronizatiom...")
@@ -25,4 +25,4 @@ def startrealPLC():
     StartTcpServer(context=context,address=("0.0.0.0",2502))
 
 if __name__ =="__main__":
-    startrealPLC()
+    startfakePLC()
